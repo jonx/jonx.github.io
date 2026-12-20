@@ -20,7 +20,7 @@
       content="https://www.jkn.me/ferail/assets/tour-shell.png"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="/ferail/ferail.css?v=20261006-release-links" />
+    <link rel="stylesheet" href="/ferail/ferail.css?v=20261220-downloads" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261006" />
   </head>
   <body>
@@ -37,16 +37,66 @@
 
         <div class="specs">
           <span>Rust + GPUI</span>
-          <span>macOS 12+ · Windows 10+ · Linux</span>
+          <span>macOS 11+ · Windows 10+ · Linux</span>
           <span>no telemetry</span>
         </div>
 
-        <nav class="project-links" aria-label="Downloads and source code">
+        <div class="downloads" aria-label="Downloads">
+          <p class="downloads-head">
+            <b>Version 0.8.7</b> · 20 December 2026 ·
+            <a
+              href="https://github.com/jonx/Ferail/releases/tag/v0.8.7"
+              target="_blank"
+              rel="noopener"
+              >what's new</a
+            >
+          </p>
+          <ul>
+            <li>
+              <span class="os">macOS</span>
+              <a href="https://github.com/jonx/Ferail/releases/download/v0.8.7/Ferail-0.8.7.dmg">Ferail-0.8.7.dmg</a>
+              <small>28 MB · Apple silicon · signed and notarized</small>
+            </li>
+            <li>
+              <span class="os">Windows</span>
+              <a href="https://github.com/jonx/Ferail/releases/download/v0.8.7/Ferail-0.8.7-win-x64-setup.exe">Installer</a>
+              <small>37 MB · x64 · per user, updates itself</small>
+            </li>
+            <li>
+              <span class="os"></span>
+              <a href="https://github.com/jonx/Ferail/releases/download/v0.8.7/Ferail-0.8.7-win-x64.zip">Portable ZIP</a>
+              <small>56 MB · x64 · unzip anywhere</small>
+            </li>
+            <li>
+              <span class="os">Linux</span>
+              <a href="https://github.com/jonx/Ferail/releases/download/v0.8.7/ferail_0.8.7-1_amd64.deb">.deb for x64</a>
+              <small>22 MB · Ubuntu 22.04+ and Debian</small>
+            </li>
+            <li>
+              <span class="os"></span>
+              <a href="https://github.com/jonx/Ferail/releases/download/v0.8.7/ferail_0.8.7-1_arm64.deb">.deb for ARM</a>
+              <small>19 MB · Ubuntu 22.04+ and Debian</small>
+            </li>
+          </ul>
+          <p class="downloads-note">
+            The Windows builds are not code-signed: SmartScreen warns on first
+            launch, and the
+            <a
+              href="https://github.com/jonx/Ferail#download"
+              target="_blank"
+              rel="noopener"
+              >README</a
+            >
+            explains how to unblock and verify the download.
+          </p>
+        </div>
+
+        <nav class="project-links" aria-label="Releases and source code">
           <a
             href="https://github.com/jonx/Ferail/releases"
             target="_blank"
             rel="noopener"
-            >Releases on GitHub <span aria-hidden="true">↗</span></a
+            >All releases on GitHub <span aria-hidden="true">↗</span></a
           >
           <a
             href="https://github.com/jonx/Ferail"
@@ -83,6 +133,39 @@
           suddenly full.
         </figcaption>
       </figure>
+
+      <div class="pair">
+        <figure class="shot">
+          <img
+            src="/ferail/assets/tour-split.png"
+            alt="Two tabs shown side by side in one window"
+            width="1400"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Two folders at once.</b> Split right or down to put two tabs
+            side by side, and sort files between two folders or two disks by
+            dragging across.
+          </figcaption>
+        </figure>
+
+        <figure class="shot shot-small">
+          <img
+            src="/ferail/assets/tour-mini-mode.png"
+            alt="Mini Mode: a small window listing four volumes with capacity bars and two folder shortcuts"
+            width="272"
+            height="265"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Mini Mode.</b> Ferail folded into one small window you park
+            anywhere: every volume with a bar that carries its free space,
+            percentage used and total size, and the folders you drop on it as
+            shortcuts.
+          </figcaption>
+        </figure>
+      </div>
 
       <div class="pair">
         <figure class="shot">
